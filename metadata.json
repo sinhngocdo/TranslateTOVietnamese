@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Dịch và Biên tập - AI Translator & Editor",
+  "description": "A sophisticated AI-powered translation and text editing suite powered by Gemini. Translate between multiple languages and refine your text with professional editing tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
